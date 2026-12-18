@@ -18,6 +18,16 @@ Mientras busco mi primer equipo como desarrollador, no estoy «aprendiendo a pro
 
 > Mi inglés es **B1 y estoy preparando el B2**. Lo digo sin humo: lo trabajo cada semana.
 
+### 🌱 De cuidar personas a construir para personas
+
+Antes de escribir código, cuidaba personas. Fui **voluntario con mayores**, me saqué el **Técnico Superior en Integración Social**, trabajé como **educador con adolescentes** y como **monitor de multiaventura**. Años de escuchar, de tener paciencia, de entender que detrás de cada problema hay una persona esperando que alguien se quede hasta resolverlo.
+
+En 2022, con freeCodeCamp y mucha curiosidad, descubrí que esa misma forma de cuidar también se podía programar. Pasé por **DAM (2024-2026)** y defendí mi proyecto final, NeonStrike2D, con un **10**.
+
+Por eso mis proyectos tienen algo que no se aprende en un tutorial: **están pensados para la persona que está al otro lado de la pantalla**. La app de calorías que yo mismo uso cada día. El asesor de empleo que no inventa tu CV porque sabe lo que cuesta buscar trabajo. La gestión médica que seguí solo hasta dejarla bien, porque «el apaño de clase» no era suficiente para nadie.
+
+No cambié de vocación. Solo cambié de herramienta: antes acompañaba personas en persona; ahora construyo cosas que las acompañan cuando yo no estoy.
+
 ## 🕹️ Misiones completadas
 
 ### 🚀 [NeonStrike2D](https://github.com/albertocll/NeonStrike2D) — mi jefe final
