@@ -70,12 +70,6 @@ App **React Native + Expo** que estima calorías y proteína desde una foto con 
 
 </div>
 
-## 🏋️ Modo de juego
-
-Entreno fuerza **cinco días a la semana** y bici tres. La misma disciplina en el código: bloques de foco, cierre a mi hora y nada a medias.
-
-Fuera de eso: rap, pelis de terror, videojuegos de lucha y aventura, y un servidor en casa que nunca está del todo terminado — como debe ser.
-
 ---
 
 <div align="center">
